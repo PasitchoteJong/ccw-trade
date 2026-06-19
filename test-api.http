@@ -1,0 +1,19 @@
+#filename : test-api.http
+GET http://localhost:8876/api/auth/me
+
+###
+POST http://localhost:8876/api/auth/login HTTP/1.1
+Content-Type: application/json
+
+{
+    "identity" : "andy@mail.com",
+    "password" : "123456"
+}
+
+### 
+POST http://localhost:8876/api/post HTTP/1.1
+Content-Type: application/json
+
+{
+    "message": "sample"
+}
